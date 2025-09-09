@@ -1,0 +1,1402 @@
+desc: --stacks=yes --massif-out-file=massif.out.txt
+cmd: ./RaB_tree_Station_Vehicle
+time_unit: i
+#-----------
+snapshot=0
+#-----------
+time=0
+mem_heap_B=0
+mem_heap_extra_B=0
+mem_stacks_B=0
+heap_tree=empty
+#-----------
+snapshot=1
+#-----------
+time=58951849
+mem_heap_B=733392
+mem_heap_extra_B=180824
+mem_stacks_B=464
+heap_tree=empty
+#-----------
+snapshot=2
+#-----------
+time=137142111
+mem_heap_B=1632000
+mem_heap_extra_B=405712
+mem_stacks_B=688
+heap_tree=detailed
+n3: 1632000 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 1586944 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 1586944 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 1406368 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 1406368 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 158464 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 158464 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 22112 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 22112 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 36864 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 36864 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 36864 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=3
+#-----------
+time=210159012
+mem_heap_B=2545888
+mem_heap_extra_B=634232
+mem_stacks_B=592
+heap_tree=empty
+#-----------
+snapshot=4
+#-----------
+time=268493996
+mem_heap_B=3260064
+mem_heap_extra_B=812896
+mem_stacks_B=592
+heap_tree=detailed
+n3: 3260064 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 3182080 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 3182080 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 2870848 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 2870848 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 268864 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 268864 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 42368 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 42368 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 69792 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 69792 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 69792 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=5
+#-----------
+time=342424392
+mem_heap_B=4182864
+mem_heap_extra_B=1043216
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 4182864 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 4087264 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 4087264 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 3634336 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 3634336 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 400416 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 400416 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 52512 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 52512 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 87408 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 87408 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 87408 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=6
+#-----------
+time=421431359
+mem_heap_B=5208144
+mem_heap_extra_B=1299392
+mem_stacks_B=352
+heap_tree=empty
+#-----------
+snapshot=7
+#-----------
+time=538100753
+mem_heap_B=6287824
+mem_heap_extra_B=1569128
+mem_stacks_B=472
+heap_tree=empty
+#-----------
+snapshot=8
+#-----------
+time=600386045
+mem_heap_B=7102864
+mem_heap_extra_B=1772216
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 7102864 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 6941312 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 6941312 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 6045952 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 6045952 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 804928 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 804928 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 90432 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 90432 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 153360 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 153360 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 153360 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=9
+#-----------
+time=683937341
+mem_heap_B=7968256
+mem_heap_extra_B=1988936
+mem_stacks_B=472
+heap_tree=empty
+#-----------
+snapshot=10
+#-----------
+time=737349908
+mem_heap_B=8387264
+mem_heap_extra_B=2093944
+mem_stacks_B=472
+heap_tree=empty
+#-----------
+snapshot=11
+#-----------
+time=814906946
+mem_heap_B=9241088
+mem_heap_extra_B=2307152
+mem_stacks_B=408
+heap_tree=empty
+#-----------
+snapshot=12
+#-----------
+time=876258346
+mem_heap_B=10176832
+mem_heap_extra_B=2540544
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 10176832 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 9943808 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 9943808 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 8664224 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 8664224 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 1147488 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 1147488 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 132096 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 132096 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 224832 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 224832 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 224832 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=13
+#-----------
+time=951264628
+mem_heap_B=11132384
+mem_heap_extra_B=2779320
+mem_stacks_B=704
+heap_tree=detailed
+n3: 11132384 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 10877856 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 10877856 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 9500896 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 9500896 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 1231744 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 1231744 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 145216 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 145216 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 246336 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 246336 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 246336 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=14
+#-----------
+time=1065675371
+mem_heap_B=12406208
+mem_heap_extra_B=3097768
+mem_stacks_B=432
+heap_tree=empty
+#-----------
+snapshot=15
+#-----------
+time=1188316372
+mem_heap_B=14138016
+mem_heap_extra_B=3529472
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 14138016 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 13818304 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 13818304 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 12210464 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 12210464 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 1423904 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 1423904 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 183936 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 183936 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 311520 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 311520 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 311520 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=16
+#-----------
+time=1302232591
+mem_heap_B=15618000
+mem_heap_extra_B=3899360
+mem_stacks_B=2232
+heap_tree=detailed
+n3: 15618000 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 15271264 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 15271264 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 13522368 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 13522368 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 1548608 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 1548608 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 200288 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 200288 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 338544 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 338544 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 338544 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=17
+#-----------
+time=1390464916
+mem_heap_B=16902112
+mem_heap_extra_B=4219752
+mem_stacks_B=456
+heap_tree=empty
+#-----------
+snapshot=18
+#-----------
+time=1456864372
+mem_heap_B=17779552
+mem_heap_extra_B=4438496
+mem_stacks_B=592
+heap_tree=detailed
+n3: 17779552 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 17387456 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 17387456 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 15444736 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 15444736 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 1715552 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 1715552 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 227168 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 227168 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 383904 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 383904 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 383904 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=19
+#-----------
+time=1561901874
+mem_heap_B=19061408
+mem_heap_extra_B=4759008
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 19061408 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 18642816 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 18642816 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 16536000 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 16536000 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 1864064 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 1864064 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 242752 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 242752 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 410400 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 410400 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 410400 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=20
+#-----------
+time=1645871068
+mem_heap_B=20036704
+mem_heap_extra_B=5003192
+mem_stacks_B=592
+heap_tree=detailed
+n3: 20036704 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 19599008 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 19599008 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 17344288 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 17344288 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 2000992 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 2000992 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 253728 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 253728 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 429504 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 429504 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 429504 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=21
+#-----------
+time=1734338335
+mem_heap_B=21039840
+mem_heap_extra_B=5254488
+mem_stacks_B=416
+heap_tree=empty
+#-----------
+snapshot=22
+#-----------
+time=1836555604
+mem_heap_B=22353536
+mem_heap_extra_B=5582296
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 22353536 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 21869280 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 21869280 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 19308864 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 19308864 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 2279520 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 2279520 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 280896 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 280896 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 476064 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 476064 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 476064 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=23
+#-----------
+time=1953347694
+mem_heap_B=23730848
+mem_heap_extra_B=5925992
+mem_stacks_B=592
+heap_tree=detailed
+n3: 23730848 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 23210400 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 23210400 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 20456192 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 20456192 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 2452064 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 2452064 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 302144 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 302144 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 512256 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 512256 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 512256 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=24
+#-----------
+time=2022890486
+mem_heap_B=24595792
+mem_heap_extra_B=6142160
+mem_stacks_B=480
+heap_tree=empty
+#-----------
+snapshot=25
+#-----------
+time=2118021078
+mem_heap_B=25699072
+mem_heap_extra_B=6417464
+mem_stacks_B=872
+heap_tree=detailed
+n3: 25699072 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 25137056 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 25137056 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 22136160 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 22136160 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 2673792 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 2673792 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 327104 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 327104 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 553824 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 553824 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 553824 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=26
+#-----------
+time=2215197064
+mem_heap_B=26647216
+mem_heap_extra_B=6654136
+mem_stacks_B=688
+heap_tree=empty
+#-----------
+snapshot=27
+#-----------
+time=2280836761
+mem_heap_B=27553744
+mem_heap_extra_B=6880368
+mem_stacks_B=2232
+heap_tree=detailed
+n3: 27553744 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 26949920 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 26949920 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 23658592 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 23658592 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 2940192 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 2940192 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 351136 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 351136 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 595632 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 595632 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 595632 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=28
+#-----------
+time=2391552756
+mem_heap_B=28719312
+mem_heap_extra_B=7171552
+mem_stacks_B=352
+heap_tree=empty
+#-----------
+snapshot=29
+#-----------
+time=2470528968
+mem_heap_B=29541216
+mem_heap_extra_B=7377232
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 29541216 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 28898752 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 28898752 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 25349600 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 25349600 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 3174880 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 3174880 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 374272 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 374272 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 634272 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 634272 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 634272 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=30
+#-----------
+time=2570491491
+mem_heap_B=30706544
+mem_heap_extra_B=7668144
+mem_stacks_B=432
+heap_tree=empty
+#-----------
+snapshot=31
+#-----------
+time=2631991687
+mem_heap_B=31360672
+mem_heap_extra_B=7831800
+mem_stacks_B=592
+heap_tree=detailed
+n3: 31360672 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 30673376 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 30673376 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 26901056 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 26901056 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 3371200 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 3371200 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 401120 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 401120 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 679104 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 679104 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 679104 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=32
+#-----------
+time=2732422480
+mem_heap_B=32635104
+mem_heap_extra_B=8150128
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 32635104 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 31925824 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 31925824 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 27959424 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 27959424 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 3552896 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 3552896 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 413504 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 413504 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 701088 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 701088 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 701088 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=33
+#-----------
+time=2812606889
+mem_heap_B=33626304
+mem_heap_extra_B=8397984
+mem_stacks_B=672
+heap_tree=detailed
+n3: 33626304 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 32896384 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 32896384 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 28768864 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 28768864 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 3702304 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 3702304 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 425216 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 425216 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 721728 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 721728 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 721728 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=34
+#-----------
+time=2867417818
+mem_heap_B=34302528
+mem_heap_extra_B=8566584
+mem_stacks_B=592
+heap_tree=detailed
+n3: 34302528 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 33555808 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 33555808 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 29334912 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 29334912 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 3785472 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 3785472 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 435424 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 435424 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 738528 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 738528 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 738528 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=35
+#-----------
+time=2945938837
+mem_heap_B=35342112
+mem_heap_extra_B=8826272
+mem_stacks_B=592
+heap_tree=detailed
+n3: 35342112 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 34576576 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 34576576 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 30220192 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 30220192 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 3909696 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 3909696 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 446688 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 446688 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 757344 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 757344 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 757344 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=36
+#-----------
+time=3032655832
+mem_heap_B=36413392
+mem_heap_extra_B=9094088
+mem_stacks_B=592
+heap_tree=detailed
+n3: 36413392 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 35623616 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 35623616 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 31169536 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 31169536 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 3993088 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 3993088 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 460992 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 460992 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 781584 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 781584 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 781584 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=37
+#-----------
+time=3101661440
+mem_heap_B=37516176
+mem_heap_extra_B=9369128
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 37516176 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 36708160 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 36708160 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 32111520 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 32111520 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 4125088 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 4125088 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n1: 471552 0x109743: StationInsert (RaB_tree_Station_Vehicle.c:347)
+    n0: 471552 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n1: 799824 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 799824 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 799824 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=38
+#-----------
+time=3214525124
+mem_heap_B=38507856
+mem_heap_extra_B=9616952
+mem_stacks_B=472
+heap_tree=empty
+#-----------
+snapshot=39
+#-----------
+time=3304238565
+mem_heap_B=39825792
+mem_heap_extra_B=9946352
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 39825792 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 38974912 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 38974912 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 34150464 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 34150464 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 4327872 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 4327872 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 496576 in 1 place, below massif's threshold (1.00%)
+ n1: 842688 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 842688 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 842688 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=40
+#-----------
+time=3395021105
+mem_heap_B=40756576
+mem_heap_extra_B=10181344
+mem_stacks_B=736
+heap_tree=empty
+#-----------
+snapshot=41
+#-----------
+time=3483090279
+mem_heap_B=41857712
+mem_heap_extra_B=10454016
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 41857712 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 40969824 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 40969824 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 35986624 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 35986624 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 4464192 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 4464192 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 519008 in 1 place, below massif's threshold (1.00%)
+ n1: 879696 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 879696 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 879696 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=42
+#-----------
+time=3601508237
+mem_heap_B=43126544
+mem_heap_extra_B=10770800
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 43126544 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 42213024 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 42213024 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 37087872 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 37087872 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 4591680 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 4591680 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 533472 in 1 place, below massif's threshold (1.00%)
+ n1: 905328 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 905328 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 905328 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=43
+#-----------
+time=3670279023
+mem_heap_B=43964480
+mem_heap_extra_B=10980392
+mem_stacks_B=408
+heap_tree=empty
+#-----------
+snapshot=44
+#-----------
+time=3738815323
+mem_heap_B=44858272
+mem_heap_extra_B=11204008
+mem_stacks_B=472
+heap_tree=empty
+#-----------
+snapshot=45
+#-----------
+time=3832283547
+mem_heap_B=45745904
+mem_heap_extra_B=11425472
+mem_stacks_B=416
+heap_tree=empty
+#-----------
+snapshot=46
+#-----------
+time=3905229372
+mem_heap_B=46621824
+mem_heap_extra_B=11643704
+mem_stacks_B=784
+heap_tree=empty
+#-----------
+snapshot=47
+#-----------
+time=3979074756
+mem_heap_B=47582768
+mem_heap_extra_B=11883752
+mem_stacks_B=472
+heap_tree=empty
+#-----------
+snapshot=48
+#-----------
+time=4087278569
+mem_heap_B=48939184
+mem_heap_extra_B=12404512
+mem_stacks_B=768
+heap_tree=detailed
+n3: 48939184 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 47473952 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 47473952 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 41778272 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 41778272 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5092320 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5092320 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 603360 in 1 place, below massif's threshold (1.00%)
+ n1: 1020912 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1020912 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1020912 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 444320 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=49
+#-----------
+time=4121165526
+mem_heap_B=48815712
+mem_heap_extra_B=12192176
+mem_stacks_B=416
+heap_tree=empty
+#-----------
+snapshot=50
+#-----------
+time=4174578253
+mem_heap_B=49438432
+mem_heap_extra_B=12347944
+mem_stacks_B=472
+heap_tree=empty
+#-----------
+snapshot=51
+#-----------
+time=4185674432
+mem_heap_B=49574704
+mem_heap_extra_B=12381960
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 49574704 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 48521408 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 48521408 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 42695584 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 42695584 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5207776 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5207776 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 618048 in 1 place, below massif's threshold (1.00%)
+ n1: 1045104 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1045104 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1045104 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=52
+#-----------
+time=4225526584
+mem_heap_B=50070272
+mem_heap_extra_B=12506048
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 50070272 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 49007040 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 49007040 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 43123200 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 43123200 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5260224 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5260224 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 623616 in 1 place, below massif's threshold (1.00%)
+ n1: 1055040 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1055040 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1055040 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=53
+#-----------
+time=4271038462
+mem_heap_B=50571952
+mem_heap_extra_B=12631680
+mem_stacks_B=688
+heap_tree=detailed
+n3: 50571952 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 49497632 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 49497632 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 43496448 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 43496448 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5371424 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5371424 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 629760 in 1 place, below massif's threshold (1.00%)
+ n1: 1066128 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1066128 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1066128 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=54
+#-----------
+time=4324451090
+mem_heap_B=50964288
+mem_heap_extra_B=12729552
+mem_stacks_B=416
+heap_tree=empty
+#-----------
+snapshot=55
+#-----------
+time=4331766712
+mem_heap_B=51077872
+mem_heap_extra_B=12757920
+mem_stacks_B=592
+heap_tree=detailed
+n3: 51077872 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 49992800 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 49992800 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 43983200 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 43983200 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5373024 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5373024 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 636576 in 1 place, below massif's threshold (1.00%)
+ n1: 1076880 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1076880 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1076880 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=56
+#-----------
+time=4370216679
+mem_heap_B=51588624
+mem_heap_extra_B=12885544
+mem_stacks_B=592
+heap_tree=detailed
+n3: 51588624 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 50492224 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 50492224 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 44439744 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 44439744 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5408928 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5408928 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 643552 in 1 place, below massif's threshold (1.00%)
+ n1: 1088208 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1088208 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1088208 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=57
+#-----------
+time=4410390336
+mem_heap_B=52103216
+mem_heap_extra_B=13014072
+mem_stacks_B=2232
+heap_tree=detailed
+n3: 52103216 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 50996736 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 50996736 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 44909696 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 44909696 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5437152 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5437152 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 649888 in 1 place, below massif's threshold (1.00%)
+ n1: 1098288 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1098288 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1098288 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=58
+#-----------
+time=4448935921
+mem_heap_B=52625184
+mem_heap_extra_B=13144320
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 52625184 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 51508480 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 51508480 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 45381440 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 45381440 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5470976 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5470976 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 656064 in 1 place, below massif's threshold (1.00%)
+ n1: 1108512 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1108512 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1108512 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=59
+#-----------
+time=4493760016
+mem_heap_B=53152144
+mem_heap_extra_B=13275896
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 53152144 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 52024064 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 52024064 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 45840416 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 45840416 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5520832 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5520832 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 662816 in 1 place, below massif's threshold (1.00%)
+ n1: 1119888 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1119888 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1119888 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=60
+#-----------
+time=4515866275
+mem_heap_B=53555056
+mem_heap_extra_B=13538720
+mem_stacks_B=768
+heap_tree=detailed
+n3: 53555056 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 52037504 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 52037504 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 45851968 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 45851968 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5522496 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5522496 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 663040 in 1 place, below massif's threshold (1.00%)
+ n1: 1120320 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1120320 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1120320 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 397232 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=61
+#-----------
+time=4569279056
+mem_heap_B=53797664
+mem_heap_extra_B=13437088
+mem_stacks_B=408
+heap_tree=empty
+#-----------
+snapshot=62
+#-----------
+time=4606508790
+mem_heap_B=54220480
+mem_heap_extra_B=13543200
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 54220480 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 53071040 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 53071040 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 46776384 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 46776384 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5619488 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5619488 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 675168 in 1 place, below massif's threshold (1.00%)
+ n1: 1141248 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1141248 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1141248 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=63
+#-----------
+time=4648909607
+mem_heap_B=54764112
+mem_heap_extra_B=13678808
+mem_stacks_B=608
+heap_tree=detailed
+n3: 54764112 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 53603584 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 53603584 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 47234176 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 47234176 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5687968 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5687968 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 681440 in 1 place, below massif's threshold (1.00%)
+ n1: 1152336 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1152336 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1152336 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=64
+#-----------
+time=4699176495
+mem_heap_B=55310496
+mem_heap_extra_B=13815248
+mem_stacks_B=2232
+heap_tree=detailed
+n3: 55310496 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 54137344 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 54137344 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 47700192 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 47700192 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5748128 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5748128 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 689024 in 1 place, below massif's threshold (1.00%)
+ n1: 1164960 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1164960 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1164960 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=65
+#-----------
+time=4752589317
+mem_heap_B=55702240
+mem_heap_extra_B=13912864
+mem_stacks_B=352
+heap_tree=empty
+#-----------
+snapshot=66
+#-----------
+time=4761697038
+mem_heap_B=55865200
+mem_heap_extra_B=13953472
+mem_stacks_B=592
+heap_tree=detailed
+n3: 55865200 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 54679136 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 54679136 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 48140832 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 48140832 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5841856 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5841856 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 696448 in 1 place, below massif's threshold (1.00%)
+ n1: 1177872 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1177872 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1177872 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=67
+#-----------
+time=4801959943
+mem_heap_B=56423968
+mem_heap_extra_B=14092920
+mem_stacks_B=592
+heap_tree=detailed
+n3: 56423968 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 55228640 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 55228640 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 48580416 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 48580416 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5946560 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5946560 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 701664 in 1 place, below massif's threshold (1.00%)
+ n1: 1187136 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1187136 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1187136 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=68
+#-----------
+time=4855372544
+mem_heap_B=56985184
+mem_heap_extra_B=14233200
+mem_stacks_B=416
+heap_tree=empty
+#-----------
+snapshot=69
+#-----------
+time=4855495123
+mem_heap_B=56988128
+mem_heap_extra_B=14233936
+mem_stacks_B=592
+heap_tree=detailed
+n3: 56988128 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 55779072 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 55779072 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 49136480 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 49136480 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 5932512 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 5932512 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 710080 in 1 place, below massif's threshold (1.00%)
+ n1: 1200864 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1200864 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1200864 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=70
+#-----------
+time=4908907794
+mem_heap_B=57278240
+mem_heap_extra_B=14306488
+mem_stacks_B=368
+heap_tree=empty
+#-----------
+snapshot=71
+#-----------
+time=4931070348
+mem_heap_B=57556880
+mem_heap_extra_B=14375944
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 57556880 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 56333376 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 56333376 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 49574560 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 49574560 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 6040544 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 6040544 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 718272 in 1 place, below massif's threshold (1.00%)
+ n1: 1215312 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1215312 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1215312 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=72
+#-----------
+time=4963648026
+mem_heap_B=58094520
+mem_heap_extra_B=14559104
+mem_stacks_B=768
+heap_tree=detailed
+n3: 58094520 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 56746336 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 56746336 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 49941408 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 49941408 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 6081856 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 6081856 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 723072 in 1 place, below massif's threshold (1.00%)
+ n1: 1223280 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1223280 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1223280 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 124904 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=73
+#-----------
+time=5017060710
+mem_heap_B=58372224
+mem_heap_extra_B=14580000
+mem_stacks_B=400
+heap_tree=empty
+#-----------
+snapshot=74
+#-----------
+time=5025484215
+mem_heap_B=58652720
+mem_heap_extra_B=14727480
+mem_stacks_B=768
+heap_tree=detailed
+n3: 58652720 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 57225888 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 57225888 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 50370272 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 50370272 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 6127104 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 6127104 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 728512 in 1 place, below massif's threshold (1.00%)
+ n1: 1233024 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1233024 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1233024 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 193808 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=75
+#-----------
+time=5078896866
+mem_heap_B=58852080
+mem_heap_extra_B=14699824
+mem_stacks_B=416
+heap_tree=empty
+#-----------
+snapshot=76
+#-----------
+time=5114202783
+mem_heap_B=59300592
+mem_heap_extra_B=14811992
+mem_stacks_B=2232
+heap_tree=detailed
+n3: 59300592 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 58043584 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 58043584 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 51099040 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 51099040 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 6206944 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 6206944 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 737600 in 1 place, below massif's threshold (1.00%)
+ n1: 1248816 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1248816 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1248816 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=77
+#-----------
+time=5158043488
+mem_heap_B=59894896
+mem_heap_extra_B=14960512
+mem_stacks_B=592
+heap_tree=detailed
+n3: 59894896 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 58627232 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 58627232 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 51653952 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 51653952 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 6229408 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 6229408 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 743872 in 1 place, below massif's threshold (1.00%)
+ n1: 1259472 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1259472 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1259472 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=78
+#-----------
+time=5179579445
+mem_heap_B=60405400
+mem_heap_extra_B=15198424
+mem_stacks_B=768
+heap_tree=detailed
+n3: 60405400 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 58869440 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 58869440 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 51848512 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 51848512 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 6275424 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 6275424 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 745504 in 1 place, below massif's threshold (1.00%)
+ n1: 1262832 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1262832 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1262832 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 273128 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=79
+#-----------
+time=5232992040
+mem_heap_B=60555792
+mem_heap_extra_B=15125216
+mem_stacks_B=416
+heap_tree=empty
+#-----------
+snapshot=80
+#-----------
+time=5269523560
+mem_heap_B=61098192
+mem_heap_extra_B=15260448
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 61098192 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 59805280 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 59805280 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 52684768 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 52684768 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 6362016 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 6362016 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 758496 in 1 place, below massif's threshold (1.00%)
+ n1: 1284720 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1284720 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1284720 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=81
+#-----------
+time=5322936147
+mem_heap_B=61434976
+mem_heap_extra_B=15347544
+mem_stacks_B=640
+heap_tree=empty
+#-----------
+snapshot=82
+#-----------
+time=5351986537
+mem_heap_B=61709696
+mem_heap_extra_B=15412832
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 61709696 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 60399936 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 60399936 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 53261024 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 53261024 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 6370496 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 6370496 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 768416 in 1 place, below massif's threshold (1.00%)
+ n1: 1301568 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1301568 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1301568 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=83
+#-----------
+time=5399923054
+mem_heap_B=62328336
+mem_heap_extra_B=15567032
+mem_stacks_B=592
+heap_tree=detailed
+n3: 62328336 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 61006336 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 61006336 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 53759776 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 53759776 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 6471328 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 6471328 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 775232 in 1 place, below massif's threshold (1.00%)
+ n1: 1313808 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1313808 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1313808 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=84
+#-----------
+time=5447696788
+mem_heap_B=62950304
+mem_heap_extra_B=15722656
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 62950304 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 61617216 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 61617216 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 54303360 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 54303360 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 6532160 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 6532160 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 781696 in 1 place, below massif's threshold (1.00%)
+ n1: 1324896 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1324896 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1324896 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=85
+#-----------
+time=5501109386
+mem_heap_B=63493712
+mem_heap_extra_B=15858176
+mem_stacks_B=456
+heap_tree=empty
+#-----------
+snapshot=86
+#-----------
+time=5506809879
+mem_heap_B=63580704
+mem_heap_extra_B=15879904
+mem_stacks_B=2184
+heap_tree=detailed
+n3: 63580704 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 62230720 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 62230720 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 54792640 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 54792640 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 6646656 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 6646656 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 791424 in 1 place, below massif's threshold (1.00%)
+ n1: 1341792 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1341792 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1341792 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 8192 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=87
+#-----------
+time=5538522469
+mem_heap_B=64071768
+mem_heap_extra_B=16184920
+mem_stacks_B=768
+heap_tree=peak
+n3: 64071768 (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+ n1: 62283136 0x10A870: VehicleCreateNode (RaB_tree_Station_Vehicle.c:1099)
+  n3: 62283136 0x10B3B7: VehicleInsert (RaB_tree_Station_Vehicle.c:1574)
+   n1: 54844960 0x1096F7: StationInsert (RaB_tree_Station_Vehicle.c:342)
+    n0: 54844960 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+   n1: 6645920 0x109892: VehicleInsertFromStation (RaB_tree_Station_Vehicle.c:455)
+    n0: 6645920 0x109390: main (RaB_tree_Station_Vehicle.c:233)
+   n0: 792256 in 1 place, below massif's threshold (1.00%)
+ n1: 1342992 0x10B5DD: StationCreateNode (RaB_tree_Station_Vehicle.c:1672)
+  n1: 1342992 0x10968E: StationInsert (RaB_tree_Station_Vehicle.c:331)
+   n0: 1342992 0x109278: main (RaB_tree_Station_Vehicle.c:210)
+ n0: 445640 in 3 places, all below massif's threshold (1.00%)
+#-----------
+snapshot=88
+#-----------
+time=5591935041
+mem_heap_B=62320768
+mem_heap_extra_B=15565048
+mem_stacks_B=1024
+heap_tree=empty
+#-----------
+snapshot=89
+#-----------
+time=5645347628
+mem_heap_B=38586560
+mem_heap_extra_B=9635248
+mem_stacks_B=1184
+heap_tree=empty
+#-----------
+snapshot=90
+#-----------
+time=5698760199
+mem_heap_B=14852240
+mem_heap_extra_B=3708032
+mem_stacks_B=856
+heap_tree=empty
